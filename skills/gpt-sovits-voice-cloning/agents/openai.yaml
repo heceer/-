@@ -1,0 +1,4 @@
+interface:
+  display_name: "原速中文情绪配音"
+  short_description: "用 GPT-SoVITS 离线克隆中文口播，逐段质检并从音频对齐字幕"
+  default_prompt: "请用 $gpt-sovits-voice-cloning 检查我的本地音色配置，把中文稿按情绪合成原速口播，交付母带、字幕和逐段质检报告。"

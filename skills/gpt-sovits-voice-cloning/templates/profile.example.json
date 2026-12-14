@@ -1,0 +1,23 @@
+{
+  "engine": "./GPT-SoVITS",
+  "s1": "./private/speaker-e10.ckpt",
+  "ffmpeg": "./bin/ffmpeg.exe",
+  "prompts": {
+    "contrast": {
+      "file": "./private/contrast.wav",
+      "text": "同样是复习一小时，为什么有的人越做越快，有的人却连第一题都没做完呢？"
+    },
+    "emphasis": {
+      "file": "./private/emphasis.wav",
+      "text": "这一步千万别省，先把题目里的条件写清楚，再选用哪一条公式。"
+    },
+    "warm": {
+      "file": "./private/warm.wav",
+      "text": "咱们先从一道会做的题开始，拿张白纸，慢慢把思路理一遍。"
+    },
+    "question": {
+      "file": "./private/question.wav",
+      "text": "那么问题来了，如果每天只有半个小时，又该先做哪一步呢？"
+    }
+  }
+}

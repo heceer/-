@@ -1,12 +1,16 @@
 # GPT-SoVITS 中文原速情绪配音
 
-把一份中文讲稿变成能直接交给剪辑的口播母带和字幕。模型按整段连读，字幕按短句显示。每段都要通过发音和关键词两项检查，最后再用成品音频校准字幕时间。
+从配置自己的 S1 开始，学习如何通过参考音、重读位置、标点和意群，让同一段中文口播听起来有反差、有过渡、有重点。
 
-![示例口播的四段情绪与十二条字幕。段间按同镜或跨镜留白。](docs/timeline.svg)
+**[第一课　配置自己的 S1](references/s1.md)　·　[第二课　让一句话读出不同情绪](docs/EXAMPLE.md)　·　[第三课　意群与采样参数](references/phrasing.md)**
+
+![四种表达目的与单参考选择](docs/timeline.svg)
+
+本仓库仅提供教学图文、通用示例代码和虚构文本。原始录音、参考音、合成语音、训练集、微调后的权重与推理结果均应保存在仓库外。无需上传任何声音文件即可阅读和练习讲稿设计。
 
 **适用环境**　Windows 便携版 GPT-SoVITS、v5turbo、已有的个人微调 S1、CUDA 显卡和本地 FunASR。请自备有权使用的模型及四段干声。仓库只提供流程、脚本和示例文本。没有显卡或模型也能用普通 Python 先检查讲稿。
 
-[技能入口](SKILL.md) · [完整操作手册](docs/WORKFLOW.md) · [图解和实测](docs/EXAMPLE.md) · [排错](references/troubleshooting.md)
+[技能入口](SKILL.md) · [完整操作手册](docs/WORKFLOW.md) · [排错](references/troubleshooting.md)
 
 ## 快速开始
 
@@ -22,7 +26,7 @@ python .\scripts\narrate.py plan --lesson .\templates\lesson.json
 
 按照 [安装与配置](references/setup.md) 准备私人工作目录，按 [操作手册](docs/WORKFLOW.md) 执行 `check` 和 `run`。可在终端单独运行，也可将整个技能目录安装到 Codex 后这样调用。
 
-> 用 $gpt-sovits-voice-cloning 处理这篇中文口播稿。用我提供的本地配置，开头突出反差，方法部分自然过渡，数值单独强调。保持原速，核对专有名词，输出母带、字幕和质检报告。
+> 用 $gpt-sovits-voice-cloning 教我配置自己的 S1，再用同一句话演示怎么读出反差和提问的区别。只给文字和配置示例。
 
 ## 工作流
 

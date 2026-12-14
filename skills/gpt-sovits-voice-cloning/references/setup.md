@@ -10,7 +10,7 @@
 voice-work/
 ├─ profile.local.json
 ├─ private/
-│  ├─ speaker-e10.ckpt
+│  ├─ your-speaker.ckpt
 │  ├─ contrast.wav
 │  ├─ emphasis.wav
 │  ├─ warm.wav

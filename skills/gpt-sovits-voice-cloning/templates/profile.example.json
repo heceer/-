@@ -1,6 +1,6 @@
 {
   "engine": "./GPT-SoVITS",
-  "s1": "./private/speaker-e10.ckpt",
+  "s1": "./private/your-speaker.ckpt",
   "ffmpeg": "./bin/ffmpeg.exe",
   "prompts": {
     "contrast": {

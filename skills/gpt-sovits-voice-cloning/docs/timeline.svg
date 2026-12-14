@@ -1,58 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
-  <title id="title">四种情绪与十二条字幕的实测时间轴</title>
-  <desc id="desc">示例长 28.8 秒。同镜间距 160 毫秒，跨镜间距 300 毫秒。</desc>
-  <rect width="1200" height="370" fill="#fcf8f0" rx="20"/>
-  <g font-family="Inter, system-ui, 'Microsoft YaHei', sans-serif" fill="#12263d">
-    <rect x="50" y="37" width="7" height="37" rx="3" fill="#bf352e"/>
-    <text x="76" y="67" font-weight="700" font-size="32">原速口播 · 四段配音与十二条字幕</text>
-    <text x="1140" y="64" text-anchor="end" font-size="21" fill="#586675">v5turbo  /  48 kHz  /  −16 LUFS</text>
-    <g text-anchor="middle" font-size="17">
-      <path d="M90 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="90" y="112">0s</text>
-      <path d="M230 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="230" y="112">4s</text>
-      <path d="M370 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="370" y="112">8s</text>
-      <path d="M510 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="510" y="112">12s</text>
-      <path d="M650 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="650" y="112">16s</text>
-      <path d="M790 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="790" y="112">20s</text>
-      <path d="M930 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="930" y="112">24s</text>
-      <path d="M1070 122v130" stroke="#c5cfce" stroke-dasharray="4 5"/><text x="1070" y="112">28s</text>
-      <rect x="97" y="136" width="222.60000000000002" height="62" rx="8" fill="#ba372f"/>
-      <text x="208.3" y="175" font-size="21" font-weight="600" fill="white">反差 · contrast</text>
-      <rect x="97" y="206" width="46.23000000000002" height="36" rx="4" fill="#ba372f" fill-opacity=".14"/>
-      <text x="121.11500000000001" y="230" fill="#ba372f" font-weight="600">01</text>
-      <rect x="145.23000000000002" y="206" width="78.32499999999999" height="36" rx="4" fill="#ba372f" fill-opacity=".14"/>
-      <text x="185.3925" y="230" fill="#ba372f" font-weight="600">02</text>
-      <rect x="225.555" y="206" width="92.04500000000002" height="36" rx="4" fill="#ba372f" fill-opacity=".14"/>
-      <text x="272.5775" y="230" fill="#ba372f" font-weight="600">03</text>
-      <path d="M322.4 246v17" stroke="#586675"/><text x="322.4" y="286">同镜 160 ms</text>
-      <rect x="325.2" y="136" width="257.075" height="62" rx="8" fill="#176e6d"/>
-      <text x="453.73749999999995" y="175" font-size="21" font-weight="600" fill="white">过渡 · warm</text>
-      <rect x="325.2" y="206" width="79.79500000000002" height="36" rx="4" fill="#176e6d" fill-opacity=".14"/>
-      <text x="366.09749999999997" y="230" fill="#176e6d" font-weight="600">04</text>
-      <rect x="406.995" y="206" width="77.73000000000002" height="36" rx="4" fill="#176e6d" fill-opacity=".14"/>
-      <text x="446.86" y="230" fill="#176e6d" font-weight="600">05</text>
-      <rect x="486.725" y="206" width="93.54999999999995" height="36" rx="4" fill="#176e6d" fill-opacity=".14"/>
-      <text x="534.5" y="230" fill="#176e6d" font-weight="600">06</text>
-      <path d="M587.5250000000001 246v17" stroke="#586675"/><text x="587.5250000000001" y="286">跨镜 300 ms</text>
-      <rect x="592.7750000000001" y="136" width="251.82499999999982" height="62" rx="8" fill="#344c86"/>
-      <text x="718.6875" y="175" font-size="21" font-weight="600" fill="white">强调 · emphasis</text>
-      <rect x="592.7750000000001" y="206" width="62.81999999999982" height="36" rx="4" fill="#344c86" fill-opacity=".14"/>
-      <text x="625.185" y="230" fill="#344c86" font-weight="600">07</text>
-      <rect x="657.5949999999999" y="206" width="102.40500000000009" height="36" rx="4" fill="#344c86" fill-opacity=".14"/>
-      <text x="709.7974999999999" y="230" fill="#344c86" font-weight="600">08</text>
-      <rect x="762" y="206" width="80.59999999999991" height="36" rx="4" fill="#344c86" fill-opacity=".14"/>
-      <text x="803.3" y="230" fill="#344c86" font-weight="600">09</text>
-      <path d="M849.8499999999999 246v17" stroke="#586675"/><text x="849.8499999999999" y="286">跨镜 300 ms</text>
-      <rect x="855.1" y="136" width="221.89999999999998" height="62" rx="8" fill="#8f4c74"/>
-      <text x="966.05" y="175" font-size="21" font-weight="600" fill="white">反问 · question</text>
-      <rect x="855.1" y="206" width="69.6099999999999" height="36" rx="4" fill="#8f4c74" fill-opacity=".14"/>
-      <text x="890.905" y="230" fill="#8f4c74" font-weight="600">10</text>
-      <rect x="926.7099999999999" y="206" width="64.78000000000009" height="36" rx="4" fill="#8f4c74" fill-opacity=".14"/>
-      <text x="960.0999999999999" y="230" fill="#8f4c74" font-weight="600">11</text>
-      <rect x="993.49" y="206" width="81.50999999999999" height="36" rx="4" fill="#8f4c74" fill-opacity=".14"/>
-      <text x="1035.245" y="230" fill="#8f4c74" font-weight="600">12</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+  <title id="title">四种口播情绪怎么选</title>
+  <desc id="desc">用同一份个人 S1，按每段的表达目的只选一条参考音。</desc>
+  <rect width="1120" height="360" rx="20" fill="#fbf7ef"/>
+  <g fill="#152b44" font-family="system-ui,'Microsoft YaHei',sans-serif">
+    <rect x="40" y="34" width="7" height="35" rx="3" fill="#b43530"/>
+    <text x="62" y="62" font-size="28" font-weight="700">同一个 S1，四种讲法</text>
+    <text x="1074" y="60" font-size="19" text-anchor="end">先听参考音，再选情绪</text>
+    <g fill="#fff" stroke="#e2dcd2">
+      <rect x="40" y="98" width="248" height="180" rx="12"/><rect x="304" y="98" width="248" height="180" rx="12"/>
+      <rect x="568" y="98" width="248" height="180" rx="12"/><rect x="832" y="98" width="248" height="180" rx="12"/>
     </g>
-    <path stroke="#d6d6ce" d="M50 306h1100"/>
-    <text x="55" y="343" font-size="18">开头留白 0.20 s　 / 　结尾留白 0.60 s</text>
-    <text x="1140" y="343" text-anchor="end" font-size="18" font-weight="600">28.80 s　·　4 / 4 段通过质检</text>
+    <g font-weight="700" font-size="19">
+      <text x="62" y="135" fill="#b43530">01　contrast</text><text x="326" y="135" fill="#126d64">02　warm</text>
+      <text x="590" y="135" fill="#344c86">03　emphasis</text><text x="854" y="135" fill="#8f4c74">04　question</text>
+    </g>
+    <g font-weight="700" font-size="26">
+      <text x="62" y="182">点出反差</text><text x="326" y="182">带着做一步</text>
+      <text x="590" y="182">提醒易错点</text><text x="854" y="182">留一个问题</text>
+    </g>
+    <g font-size="18">
+      <text x="62" y="220">明明看了三遍，</text><text x="62" y="248">怎么还是不会呢？</text>
+      <text x="326" y="220">咱们先拿张纸，</text><text x="326" y="248">把条件写下来。</text>
+      <text x="590" y="220">先别往下算！</text><text x="590" y="248">看清单位再动笔。</text>
+      <text x="854" y="220">如果换一道题，</text><text x="854" y="248">你会从哪儿开始呢？</text>
+    </g>
+    <text x="42" y="325" font-size="19" fill="#536576">每段只选一条参考音　·　保持自然原速　·　根据内容选择，不必依次使用</text>
   </g>
 </svg>

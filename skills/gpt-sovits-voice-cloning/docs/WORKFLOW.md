@@ -67,4 +67,4 @@ Get-Content (Join-Path $out 'report.json') -Raw -Encoding utf8 | ConvertFrom-Jso
 | `report.json` | 质检摘要、文件哈希、采样位置、响度及真峰值 |
 | `inference.yaml` | 引擎可能写出的推理配置，保留在本机 |
 
-对照 [验收清单](../references/quality.md) 复核。示例时间和读数见 [实测图解](EXAMPLE.md)。
+对照 [验收清单](../references/quality.md) 复核。需要改善表现力时，参考 [情绪对照练习](EXAMPLE.md)。
